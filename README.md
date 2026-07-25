@@ -11,24 +11,6 @@
 
 ---
 
-## 📑 Table of Contents
-- [📌 Project Overview](#-project-overview)
-- [🎯 Objectives](#-objectives)
-- [📂 Project Structure](#-project-structure)
-- [🛠️ Tools & Technologies](#️-tools--technologies)
-- [📐 Data Architecture](#-data-architecture)
-- [⭐ Star Schema Design](#-star-schema-design)
-- [⚙️ Step-by-Step Implementation](#️-step-by-step-implementation)
-  - [1. Event Hub Setup](#1-event-hub-setup)
-  - [2. Data Simulation](#2-data-simulation)
-  - [3. Storage Setup](#3-storage-setup)
-  - [4. Databricks Processing](#4-databricks-processing)
-  - [5. Synapse SQL Pool](#5-synapse-sql-pool)
-  - [6. Version Control](#6-version-control)
-- [📊 Data Analytics](#-data-analytics)
-- [✅ Key Outcomes](#-key-outcomes)
-- [📜 License](#-license)
-
 ---
 
 ## 📌 Project Overview
