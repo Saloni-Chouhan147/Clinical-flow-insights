@@ -52,20 +52,7 @@ The pipeline ingests streaming data, processes it in **Databricks (PySpark)**, a
 
 ---
 
-## 📂 Project Structure
-```plaintext
-real-time-patient-flow-azure/
-│
-├── databricks-notebooks/  # Transformation notebooks
-│   ├── 01_bronze_rawdata.py
-│   ├── 02_silver_cleandata.py
-│   └── 03_gold_transform.py
-├── simulator/             # Data simulation scripts
-│   └── patient_flow_generator.py
-├── sqlpool-quries/        # SQL scripts for Synapse
-│   └── SQL_pool_quries.sql
-├── git_commands/                  # Git Commands
-└── README.md              # Project documentation
+![Hospital Patient Flow Dashboard](https://private-user-images.githubusercontent.com/151490348/484060254-cf1f84dc-c1a5-4f07-84aa-1658abb4db16.png)
 ```
 
 ---
