@@ -32,28 +32,6 @@ The pipeline ingests streaming data, processes it in **Databricks (PySpark)**, a
 - Implement a **star schema** in **Synapse SQL Pool** for efficient querying.
 - Enable **Version Control** with Git.
 
----
 
-![Hospital Patient Flow Dashboard](https://private-user-images.githubusercontent.com/151490348/484060254-cf1f84dc-c1a5-4f07-84aa-1658abb4db16.png)
-```
-
----
-
-## 🛠️ Tools & Technologies
-- **Azure Event Hub** – Real-time data ingestion
-- **Azure Databricks** – PySpark-based ETL processing
-- **Azure Data Lake Storage** – Staging raw and curated data
-- **Azure Synapse SQL Pool** – Data warehouse for analytics
-- **Power BI** – Dashboarding (future step)
-- **Python 3.9+** – Core programming
-- **Git** – Version control
-
----
-
-## 📐 Data Architecture
-The pipeline follows a **multi-layered architecture**:
-- **Bronze Layer**: Raw JSON data from Event Hub stored in ADLS.
-- **Silver Layer**: Cleaned and structured data (validated types, null handling).
-- **Gold Layer**: Aggregated and transformed data ready for BI consumption.
 
 ---
